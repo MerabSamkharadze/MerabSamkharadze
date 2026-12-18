@@ -415,8 +415,8 @@ post-release bugs after I made code review mandatory.</sub>
 only the public side — side projects, experiments and the things I build in the evenings.</sub>
 
 <p align="center">
-  <img alt="Contribution streak" height="180" src="{STREAK.format(u=USER)}">
-  <img alt="Most used languages" height="180" src="{CARD.format(u=USER)}">
+  <img alt="Contribution streak" height="165" src="{STREAK.format(u=USER)}">
+  <img alt="Most used languages" height="165" src="{CARD.format(u=USER)}">
 </p>
 
 ## Say hello

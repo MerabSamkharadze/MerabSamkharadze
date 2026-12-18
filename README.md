@@ -115,8 +115,8 @@ post-release bugs after I made code review mandatory.</sub>
 only the public side — side projects, experiments and the things I build in the evenings.</sub>
 
 <p align="center">
-  <img alt="Contribution streak" height="180" src="https://streak-stats.demolab.com?user=MerabSamkharadze&hide_border=true&background=0D0F11&ring=FF5D2A&fire=FF9D47&currStreakLabel=FF5D2A&sideLabels=C9CDD4&dates=7E8695&stroke=292C32&sideNums=C9CDD4&currStreakNum=FF5D2A&excludeDaysLabel=7E8695&card_width=420">
-  <img alt="Most used languages" height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MerabSamkharadze&layout=compact&hide_border=true&bg_color=0D0F11&title_color=FF5D2A&text_color=C9CDD4&langs_count=6&exclude_repo=chatwith,fullstack-hy2020.github.io&card_width=330">
+  <img alt="Contribution streak" height="165" src="https://streak-stats.demolab.com?user=MerabSamkharadze&hide_border=true&background=0D0F11&ring=FF5D2A&fire=FF9D47&currStreakLabel=FF5D2A&sideLabels=C9CDD4&dates=7E8695&stroke=292C32&sideNums=C9CDD4&currStreakNum=FF5D2A&excludeDaysLabel=7E8695&card_width=420">
+  <img alt="Most used languages" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MerabSamkharadze&layout=compact&hide_border=true&bg_color=0D0F11&title_color=FF5D2A&text_color=C9CDD4&langs_count=6&exclude_repo=chatwith,fullstack-hy2020.github.io&card_width=330">
 </p>
 
 ## Say hello
