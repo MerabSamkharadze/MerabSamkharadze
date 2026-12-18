@@ -1,3 +1,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# CV drafts live here while they are being written — never publish them.
+Merab_Samkharadze_*.md
+Merab_Samkharadze_*.pdf

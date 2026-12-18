@@ -50,7 +50,7 @@ THEMES = {
 # Four figures, lifted straight from the CV hero stats.
 METRICS = [("100k+", "ACTIVE USERS"), ("20+", "CAMPAIGN UIS"),
            ("50+", "SHARED COMPONENTS"), ("2+", "YEARS IN PRODUCTION")]
-HERO_STACK = "angular · typescript · rxjs · ngrx · nestjs · postgresql"
+HERO_STACK = "angular · next.js · nest.js · typescript · python · postgresql"
 
 
 def build_hero(t):
@@ -129,9 +129,9 @@ def build_hero(t):
         f' calcMode="spline" keySplines="{EASE}"/></rect>')
 
     # ---- role + stack ----
-    s, rw = draw(semi, "Angular Developer", 27, PAD, 296, t["fg"], tracking=-0.005)
+    s, rw = draw(semi, "Web Developer", 27, PAD, 296, t["fg"], tracking=-0.005)
     add(s)
-    s, _ = draw(mono, "  /  front end that ships on the date marketing picked", 14,
+    s, _ = draw(mono, "  /  front ends, APIs and the data behind them", 14,
                 PAD + rw, 296, t["muted"])
     add(s)
 
@@ -157,8 +157,8 @@ def build_hero(t):
 
     return (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"'
             f' viewBox="0 0 {HERO_W} {HERO_H}" width="{HERO_W}" height="{HERO_H}" role="img"'
-            f' aria-label="Merab Samkharadze — Angular Developer, Tbilisi, Georgia">'
-            f'<title>Merab Samkharadze — Angular Developer</title>'
+            f' aria-label="Merab Samkharadze — Web Developer, Tbilisi, Georgia">'
+            f'<title>Merab Samkharadze — Web Developer</title>'
             + "".join(o) + "</svg>")
 
 
@@ -213,25 +213,25 @@ PLAIN = "https://img.shields.io/badge/{label}-0D0F11?style=flat-square&labelColo
 
 STACK = [
     ("Front end", [
-        ("Angular_14—21", "angular", "DD0031"), ("TypeScript", "typescript", "3178C6"),
-        ("RxJS", "reactivex", "B7178C"), ("NgRx", "ngrx", "BA2BD2"),
-        ("JavaScript", "javascript", "F7DF1E"), ("React", "react", "61DAFB"),
-        ("Next.js", "nextdotjs", "FFFFFF"),
-    ]),
-    ("Styling & markup", [
-        ("SCSS_/_BEM", "sass", "CC6699"), ("Tailwind", "tailwindcss", "06B6D4"),
-        ("CSS", "css", "663399"), ("HTML5", "html5", "E34F26"),
-        ("PrimeNG", "primeng", "DD0031"),
+        ("Angular_14—21", "angular", "DD0031"), ("Next.js", "nextdotjs", "FFFFFF"),
+        ("TypeScript", "typescript", "3178C6"), ("RxJS", "reactivex", "B7178C"),
+        ("NgRx", "ngrx", "BA2BD2"), ("React", "react", "61DAFB"),
+        ("JavaScript", "javascript", "F7DF1E"),
     ]),
     ("Back end", [
-        ("Node.js", "nodedotjs", "5FA04E"), ("NestJS", "nestjs", "E0234E"),
         ("Python", "python", "3776AB"), ("FastAPI", "fastapi", "009688"),
+        ("NestJS", "nestjs", "E0234E"), ("Node.js", "nodedotjs", "5FA04E"),
         ("WebSockets", "socketdotio", "FFFFFF"), ("JWT_/_RBAC", "jsonwebtokens", "D63AFF"),
     ]),
     ("Data", [
         ("PostgreSQL", "postgresql", "4169E1"), ("Prisma", "prisma", "FFFFFF"),
         ("Supabase", "supabase", "3FCF8E"), ("MySQL", "mysql", "4479A1"),
         ("Neon", "neon", "00E599"),
+    ]),
+    ("Styling & markup", [
+        ("SCSS_/_BEM", "sass", "CC6699"), ("Tailwind", "tailwindcss", "06B6D4"),
+        ("CSS", "css", "663399"), ("HTML5", "html5", "E34F26"),
+        ("PrimeNG", "primeng", "DD0031"),
     ]),
     ("Testing", [
         ("Vitest", "vitest", "6E9F18"), ("Jest", "jest", "C21325"),
@@ -242,10 +242,10 @@ STACK = [
         ("WebGL", "webgl", "E34F26"),
     ]),
     ("Tooling", [
-        ("Git", "git", "F05032"), ("Nx", "nx", "4FA8FF"), ("Vite", "vite", "646CFF"),
-        ("Vercel", "vercel", "FFFFFF"), ("Firebase", "firebase", "FFCA28"),
-        ("Figma_/_Zeplin", "figma", "F24E1E"), ("Jira", "jira", "0052CC"),
-        ("Postman", "postman", "FF6C37"),
+        ("Git", "git", "F05032"), ("Docker", "docker", "2496ED"), ("Nx", "nx", "4FA8FF"),
+        ("Vite", "vite", "646CFF"), ("Vercel", "vercel", "FFFFFF"),
+        ("Firebase", "firebase", "FFCA28"), ("Figma_/_Zeplin", "figma", "F24E1E"),
+        ("Jira", "jira", "0052CC"), ("Postman", "postman", "FF6C37"),
     ]),
 ]
 
@@ -263,15 +263,31 @@ stack_rows = "\n".join(
 )
 
 PROJECTS = [
+    ("jobs-ge-crawler", "jobs-ge-crawler",
+     "A polite, restartable crawler that turns jobs.ge ads into rows you can query: "
+     "rate limiting that honours Retry-After, idempotent upserts so an interrupted run "
+     "just runs again, and raw pages kept so a parser fix replays offline. Georgian pay "
+     "lines and city names are the hard part, and the reason it has 44 tests.",
+     "Python · SQLite · requests · pytest", None),
     ("ekho", "ekho",
      "Finds who and what is mentioned in Georgian-language audio — speech recognition with "
      "timestamps, Georgian morphology, and an LLM whose quote must appear in the transcript "
-     "verbatim or the answer is thrown away.",
-     "Python · FastAPI · PostgreSQL · Angular", None),
+     "verbatim or the answer is thrown away. Early days: the toolchain, migrations and "
+     "cross-platform CI are in, and the pipeline lands a stage at a time — each one "
+     "keeping its state in Postgres so it can be retried.",
+     "Python 3.12 · PostgreSQL · Docker · uv", None),
     ("Kvali", "chatwith",
      "Written conversations with reconstructions of people from history, built only from what "
-     "they actually wrote. The first voice is Ilia Chavchavadze.",
-     "TypeScript monorepo · LLM pipeline", None),
+     "they actually wrote — which first meant collecting it. A restartable scraper pulled 253 "
+     "documents, 7.6 MB of Georgian, from Wikisource, the MediaWiki API and the National "
+     "Library's digital archive, keeping the author's text and dropping the editors' notes. "
+     "The model's quotations are then checked against that corpus word for word. The first "
+     "voice is Ilia Chavchavadze.",
+     "Node.js · TypeScript · MediaWiki API · Claude API", None),
+    ("b2b-crm-api", "b2b-crm-api",
+     "CRM API built the way I argue backends should be: encapsulated services, interface-driven "
+     "providers, DTO validation on every request contract, JWT with role guards.",
+     "NestJS · Prisma · PostgreSQL", None),
     ("AVP Simulator", "Parking-Model",
      "Interactive 3D model of an automated underground car park: a deterministic simulation "
      "engine, and a three.js scene that only ever visualises engine state.",
@@ -280,10 +296,6 @@ PROJECTS = [
      "Catalogue e-commerce for a Georgian handmade-crochet brand that until now sold only "
      "through Instagram DMs. Georgian-first, self-hosted Georgian fonts.",
      "Next.js · Neon Postgres · Tailwind", "https://cheria.ge"),
-    ("b2b-crm-api", "b2b-crm-api",
-     "CRM API built the way I argue backends should be: encapsulated services, interface-driven "
-     "providers, DTO validation on every request contract, JWT with role guards.",
-     "NestJS · Prisma · PostgreSQL", None),
     ("flow", "flow",
      "Angular workspace built around NgRx — store, effects and entity adapters wired to "
      "Firebase, the pattern I use at work taken apart and rebuilt.",
@@ -314,7 +326,7 @@ README = f"""<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="{RAW}/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="{RAW}/hero-light.svg">
-    <img alt="Merab Samkharadze — Angular Developer, Tbilisi, Georgia" src="{RAW}/hero-dark.svg">
+    <img alt="Merab Samkharadze — Web Developer, Tbilisi, Georgia" src="{RAW}/hero-dark.svg">
   </picture>
 </p>
 
@@ -327,14 +339,16 @@ README = f"""<p align="center">
 
 ## whoami
 
-I build Angular front ends for products that are already live, and I ship them on the date
-marketing picked — because that date does not move.
+I build the whole page and what stands behind it: Angular and Next.js on the front, Nest.js and
+Python on the back, and the PostgreSQL both of them talk to. All of it ships on the date marketing
+picked — because that date does not move.
 
 Right now that means **two production Angular products at the same time**: a promotions platform
 with **100k+ active users**, and a cross-border HealthTech marketplace where I joined a codebase
-somebody else had been writing for three and a half months and have since written **45% of it**.
-On my own time I built and shipped a bilingual job board end to end — PostgreSQL schema,
-row-level security, application, SEO layer. All 291 commits are mine.
+somebody else had been writing for three and a half months and have since written **about 80%**
+of it. On my own time I built and shipped a bilingual job board end to end — PostgreSQL schema,
+row-level security, the crawlers that keep the feed full, and the SEO layer. All 303 commits are
+mine.
 
 I came to this from economics — BSc and MSc from Tbilisi State University — which is probably why
 I measure before I optimise. It is how I found and deleted **7 seconds** of pointless work from a
@@ -365,14 +379,14 @@ that treats the date as a fact.
 **MedSocial**<br>
 <sub>Angular Developer, remote · 06/2026 → now</sub>
 
-Cross-border HealthTech marketplace. I joined an Angular 21 codebase three and a half months in
-and built the whole doctor–patient chat over WebSockets: presence, typing, optimistic send, an
-offline outbox and gap healing over REST.
+Cross-border HealthTech marketplace. I joined an Angular 21 codebase three and a half months in,
+audited it into a prioritised backlog, and built the whole doctor–patient chat over WebSockets:
+presence, typing, optimistic send, an offline outbox and gap healing over REST.
 
-`45%` of the source is mine<br>
-`81` commits in 5 weeks<br>
+`~80%` of the source is mine<br>
 `9.4s → 0ms` listings page<br>
-`33 → 0` failing spec files
+`33 → 0` failing spec files<br>
+`86 → 540` tests
 
 </td>
 <td width="33%" valign="top">
@@ -380,11 +394,12 @@ offline outbox and gap healing over REST.
 **dasaqmdi.com**<br>
 <sub>My own product · live</sub>
 
-Bilingual job board serving seekers, employers and admins from one codebase. Search built for how
-this market actually types: Georgian words in Latin letters and English words in Georgian ones,
-expanded through a transliteration layer before it ever hits the index.
+Bilingual job board serving seekers, employers and admins from one codebase. Idempotent crawlers
+parse Georgian ad text from external sources into structured fields; search is built for how this
+market actually types, Georgian words in Latin letters, expanded through transliteration before
+the index.
 
-`291` commits, all mine<br>
+`303` commits, all mine<br>
 `53` row-level security policies<br>
 `37` migrations across 14 tables<br>
 `tsvector + GIN` full-text search
@@ -402,6 +417,18 @@ post-release bugs after I made code review mandatory.</sub>
 <table width="100%">
 {stack_rows}
 </table>
+
+## Working with AI
+
+I build with Claude Code and Cursor in the loop — **ekho**, **dasaqmdi** and the parking simulator
+each carry the instruction file that drives it — and nothing reaches a main branch because a model
+said it was right.
+
+The rule I work by is the one ekho enforces in code: a language model only ever verifies cheap,
+high-recall candidates, and its answer is thrown away unless the quote it cites appears in the
+transcript verbatim. Output that cannot be checked is not a result. In practice that means reading
+generated code before running it, keeping `mypy --strict`, a linter and tests between a model and
+the branch, and reviewing an AI-written migration or crawler exactly the way I review anyone else's.
 
 ## Built because I wanted it to exist
 
@@ -421,8 +448,9 @@ only the public side — side projects, experiments and the things I build in th
 
 ## Say hello
 
-I am open to new opportunities — Angular, TypeScript, and front ends that have to hold up under
-real traffic. The fastest way to reach me is email; the fullest picture is the portfolio.
+I am open to new opportunities — front ends that have to hold up under real traffic, and the APIs,
+crawlers and databases behind them. Angular, Next.js, Nest.js, Python. The fastest way to reach me
+is email; the fullest picture is the portfolio.
 
 <p align="center">
   <a href="{PORTFOLIO}/"><img alt="Portfolio" src="{RAW}/btn-portfolio.svg"></a>
