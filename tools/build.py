@@ -262,14 +262,13 @@ stack_rows = "\n".join(
     for group, items in STACK
 )
 
-# Re-add to PROJECTS the moment the repo is public:
-# ("jobs-ge-crawler", "jobs-ge-crawler",
-#      "A polite, restartable crawler that turns jobs.ge ads into rows you can query: "
-#      "rate limiting that honours Retry-After, idempotent upserts so an interrupted run "
-#      "just runs again, and raw pages kept so a parser fix replays offline. Georgian pay "
-#      "lines and city names are the hard part, and the reason it has 44 tests.",
-#      "Python · SQLite · requests · pytest", None),
 PROJECTS = [
+("jobs-ge-crawler", "jobs-ge-crawler",
+     "A polite, restartable crawler that turns jobs.ge ads into rows you can query: "
+     "rate limiting that honours Retry-After, idempotent upserts so an interrupted run "
+     "just runs again, and raw pages kept so a parser fix replays offline. Georgian pay "
+     "lines and city names are the hard part, and the reason it has 44 tests.",
+     "Python · SQLite · requests · pytest", None),
     ("ekho", "ekho",
      "Finds who and what is mentioned in Georgian-language audio — speech recognition with "
      "timestamps, Georgian morphology, and an LLM whose quote must appear in the transcript "
