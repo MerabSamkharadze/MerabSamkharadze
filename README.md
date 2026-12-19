@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://merab-samkharadze-portfolio.vercel.app/"><img alt="Portfolio" src="https://raw.githubusercontent.com/MerabSamkharadze/MerabSamkharadze/main/assets/btn-portfolio.svg"></a>
-  <a href="https://www.linkedin.com/in/merab-samkharadze-15301b131"><img alt="LinkedIn" src="https://raw.githubusercontent.com/MerabSamkharadze/MerabSamkharadze/main/assets/btn-linkedin.svg"></a>
+  <a href="https://www.linkedin.com/in/merabsamkharadze"><img alt="LinkedIn" src="https://raw.githubusercontent.com/MerabSamkharadze/MerabSamkharadze/main/assets/btn-linkedin.svg"></a>
   <a href="mailto:samkharadzemerab@gmail.com"><img alt="Email" src="https://raw.githubusercontent.com/MerabSamkharadze/MerabSamkharadze/main/assets/btn-email.svg"></a>
   <a href="https://merab-samkharadze-portfolio.vercel.app/Merab_Samkharadze_CV.pdf"><img alt="Download CV" src="https://raw.githubusercontent.com/MerabSamkharadze/MerabSamkharadze/main/assets/btn-cv.svg"></a>
 </p>
@@ -143,7 +143,7 @@ is email; the fullest picture is the portfolio.
 
 <p align="center">
   <a href="https://merab-samkharadze-portfolio.vercel.app/"><img alt="Portfolio" src="https://raw.githubusercontent.com/MerabSamkharadze/MerabSamkharadze/main/assets/btn-portfolio.svg"></a>
-  <a href="https://www.linkedin.com/in/merab-samkharadze-15301b131"><img alt="LinkedIn" src="https://raw.githubusercontent.com/MerabSamkharadze/MerabSamkharadze/main/assets/btn-linkedin.svg"></a>
+  <a href="https://www.linkedin.com/in/merabsamkharadze"><img alt="LinkedIn" src="https://raw.githubusercontent.com/MerabSamkharadze/MerabSamkharadze/main/assets/btn-linkedin.svg"></a>
   <a href="mailto:samkharadzemerab@gmail.com"><img alt="Email" src="https://raw.githubusercontent.com/MerabSamkharadze/MerabSamkharadze/main/assets/btn-email.svg"></a>
 </p>
 
